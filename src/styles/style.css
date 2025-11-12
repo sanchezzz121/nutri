@@ -1,0 +1,240 @@
+:root {
+    --cor-primaria: #FFF5F7;
+    
+    --cor-secundaria: #F8C8DC;
+    
+    --cor-destaque: #005B96;
+    
+    --cor-apoio: #A7C7E7;
+    
+    --cor-texto: #333333;
+    --cor-fundo-claro: #EEEEEE;
+}
+
+
+.bg-primaria {
+    background-color: var(--cor-primaria);
+}
+
+.bg-secundaria {
+    background-color: var(--cor-secundaria);
+}
+
+.bg-destaque {
+    background-color: var(--cor-destaque);
+}
+
+.bg-apoio {
+    background-color: var(--cor-apoio);
+}
+
+.bg-texto {
+    background-color: var(--cor-texto);
+}
+
+.bg-fundo-claro {
+    background-color: var(--cor-fundo-claro);
+}
+
+
+.text-primaria {
+    color: var(--cor-primaria);
+}
+
+.text-secundaria {
+    color: var(--cor-secundaria);
+}
+
+.text-destaque {
+    color: var(--cor-destaque);
+}
+
+.text-apoio {
+    color: var(--cor-apoio);
+}
+
+.text-texto {
+    color: var(--cor-texto);
+}
+
+.text-fundo-claro {
+    color: var(--cor-fundo-claro);
+}
+
+
+
+#Objetivos {
+    background-image: url('../img/objetivos/Untitled2.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+
+hr{
+    display: none;
+}
+
+#Parcerias {
+    background-image: url('../img/Parcerias/nutri2.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+
+
+@media (min-width: 992px) {
+
+    #Parcerias {
+        background-image: url('../img/Parcerias/nutri.jpg');
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        background-repeat: no-repeat;
+    }
+
+    #Home {
+
+
+        min-height: 100vh;
+    }
+
+    body {
+        background-image: url('../img/Home/nutri.jpg');
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        background-repeat: no-repeat;
+    }
+
+    #Objetivos {
+        background-image: url('../img/objetivos/Untitled.png');
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        background-repeat: no-repeat;
+    }
+}
+
+#carouselFrases .carousel-inner {
+    max-height: 200px;
+    align-items: center;
+    justify-content: center;
+}
+
+#carouselFrases .carousel-item {
+    transition: opacity 1.2s ease-in-out, transform 1.2s ease-in-out;
+}
+
+#carouselFrases .carousel-item-next.carousel-item-start,
+#carouselFrases .carousel-item-prev.carousel-item-end {
+    transform: scale(0.98);
+    opacity: 0;
+}
+
+#carouselFrases h2,
+#carouselFrases p {
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+#carouselFrases .active h2,
+#carouselFrases .active p {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+
+
+#mynav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 999;
+    padding: 1rem 2rem;
+    
+    transition: padding 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+    background-color: transparent;
+    
+    color: var(--cor-texto);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+#mynav.scrolled {
+    padding: 0.8rem 2rem;
+    
+    background-color: var(--cor-primaria);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+
+#mynav a {
+    position: relative;
+    color: var(--cor-texto);
+    text-decoration: none;
+    margin: 0 1rem;
+    padding: 0.25rem 0;
+    transition: color 0.3s ease;
+}
+
+
+#mynav a::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0%;
+    height: 3px;
+    background-color: var(--cor-destaque);
+    transition: width 0.3s ease;
+    border-radius: 2px;
+}
+
+
+#mynav a:hover::after,
+#mynav a.active::after {
+    width: 100%;
+}
+
+
+#mynav a:hover {
+    color: var(--cor-destaque);
+}
+
+
+.navbar-toggler {
+    border: none;
+    background-color: var(--cor-destaque);
+    color: #fff;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+
+.navbar-toggler:hover {
+    background-color: var(--cor-apoio);
+    transform: scale(1.05);
+}
+
+
+#mynav .logo {
+    font-weight: bold;
+    font-size: 1.5rem;
+    color: var(--cor-destaque);
+    transition: transform 0.3s ease;
+}
+
+
+#mynav .logo:hover {
+    transform: scale(1.1);
+}
+
+
